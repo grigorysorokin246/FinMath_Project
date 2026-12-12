@@ -21,13 +21,6 @@ venv/
 Thumbs.db
 desktop.ini
 
-# Data
-Data/raw/*
-!Data/raw/.gitkeep
-
-Data/processed/*
-!Data/processed/.gitkeep
-
 # Large simulation outputs
 results/simulations/*
 !results/simulations/.gitkeep

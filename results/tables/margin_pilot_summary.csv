@@ -1,0 +1,6 @@
+margin_coefficient,runs,runs_with_calls,total_margin_calls,runs_with_sales,mean_forced_sales,mean_margin_sales,mean_expiry_sales,mean_active_contracts,mean_expired_contracts,total_defaults
+0.1,3,0,0,0,0.0,0.0,0.0,40.0,3332.0,0
+0.15,3,0,0,0,0.0,0.0,0.0,40.0,3332.0,0
+0.2,3,0,0,0,0.0,0.0,0.0,40.0,3332.0,0
+0.25,3,0,0,0,0.0,0.0,0.0,40.0,3332.0,0
+0.3,3,2,86,2,0.07708338501336891,0.07708338501336891,0.0,39.999809523809525,3332.0,0

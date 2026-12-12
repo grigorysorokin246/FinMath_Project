@@ -1,0 +1,17 @@
+{
+  "inputs": {
+    "src/config.py": "cf80dcb99a52c4e211ec33a9e33338cb6a99860213e83031354ba2f7d91c92c2",
+    "src/agents.py": "21153c4cfc3811e4b3d100090bbbc6a871e57af6111f0108699404b203ec756b",
+    "src/market.py": "1ef371ee866edb115565e0c1ea28c9183683aea41dea8e87af60634372497622",
+    "src/margin.py": "7d09beaca9fe2f4e52969782c496f428575e8f9dfe612dc27e7688208eea8555",
+    "src/option_pricing.py": "3c7a988101f67f6cec887e76bfeb572ff86e331637079591a82f0f39aa1f631e",
+    "src/volatility.py": "77820f43315d5f9f38c2c29f723b3b5c2214a7a3d40a36e4b899bebfa2fbef44",
+    "src/simulation.py": "403350358281a4da9547ee6c32146279c6ea8552b204f78e05434d094e038015",
+    "src/metrics.py": "d3f9f90a65466507aeef06c7ecbafe47a224dde908b44c14f37d85f2550fba82",
+    "src/calibration.py": "9f38639d5b6f385dd1e10f739fe3dfdf13e233d2ae905cf463305a737f9122a7",
+    "src/experiments/runs.py": "fad060d9f0f9c341c4055b652f77bb635d56e31a155af1348727e1580151bb61",
+    "configs/calibrated_market.json": "181ece75b5c28c1d6c70ee50bc458c89667f9e16655a61e39d78ca43a03ec690",
+    "configs/calibrated_market_buffer.json": "c5d84a4e8423e51227fd630e24c17739a9e0556134c0c69e275967c8e3fc8bdc"
+  },
+  "output": "7344099e0fa376d43abd4fc4e7403ef5b127d3661eca69f45ae5ec9fefffefde"
+}

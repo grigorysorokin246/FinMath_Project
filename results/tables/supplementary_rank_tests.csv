@@ -1,0 +1,3 @@
+model,method,statistic,p_raw,effect_name,effect,ci_low,ci_high,null,p_holm
+A,Permutation Kruskal–Wallis,135.96249930404483,0.0001999600079984003,Descriptive eta-squared (original scale),0.33121674800619477,0.23880829917010601,0.4511559642529373,Identical FLV distributions; not equality of means alone.,0.0003999200159968006
+B,Permutation Kruskal–Wallis,14.58256828685262,0.003999200159968006,Descriptive eta-squared (original scale),0.01359043185476446,0.004678449838932195,0.07215275132373947,Identical FLV distributions; not equality of means alone.,0.003999200159968006

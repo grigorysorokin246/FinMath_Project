@@ -1,0 +1,2 @@
+seed,margin_coefficient,observations,mean_daily_log_return,annualized_volatility,absolute_return_acf_1,return_acf_1,excess_kurtosis,expected_shortfall_95,maximum_drawdown,forced_liquidation_volume,forced_sales_units,margin_sales_units,expiry_sales_units,margin_calls,mean_active_contracts,issued_contracts,closed_contracts,new_defaults
+731,0.15,1750,2.8099519131284587e-05,0.15667385092261926,0.11259696986419367,0.07535005821985465,0.1259096868267937,0.02098637907015949,0.2196919682172953,0.0,0.0,0.0,0.0,0,40.0,3332,0,0

@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Data
+Data/raw/*
+!Data/raw/.gitkeep
+
+Data/processed/*
+!Data/processed/.gitkeep
+
+# Large simulation outputs
+results/simulations/*
+!results/simulations/.gitkeep

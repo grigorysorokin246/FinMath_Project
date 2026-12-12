@@ -1,0 +1,6 @@
+metric,value
+mean_daily_log_return,0.0004808345112526084
+annualized_volatility,0.17233349448830912
+absolute_return_acf_1,0.36575630345349863
+median_vix_annual,0.163
+mean_risk_free_rate,0.005137471036080768
